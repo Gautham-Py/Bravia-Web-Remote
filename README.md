@@ -109,4 +109,4 @@ Bravia-Tv-Remote/
 
 This is an independent, unofficial open-source project and is **not** affiliated with, endorsed, sponsored, or supported by Sony Corporation or any of its subsidiaries. "Sony" and "Bravia" are registered trademarks of Sony Group Corporation. 
 
-This software interacts with local network APIs and Android Debug Bridge (ADB) on your personal hardware. Use it at your own risk—the author is not responsible for any unintended changes to your TV's settings, installed apps, or network configuration.
+This software interacts with local network APIs and Android Debug Bridge (ADB) on your personal hardware. Use it at your own risk-the author is not responsible for any unintended changes to your TV's settings, installed apps, or network configuration.
