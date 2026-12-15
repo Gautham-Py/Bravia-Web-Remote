@@ -25,7 +25,7 @@ ALLOWED_ADB_KEYCODES = {
 
 def load_config():
     """Load TV IP, ADB port, and server port from config.json with env overrides."""
-    config = {"tv_ip": "111.111.1.111", "adb_port": 5555, "port": 3000}
+    config = {"tv_ip": "192.168.1.100", "adb_port": 5555, "port": 3000}
     if CONFIG_PATH.exists():
         with CONFIG_PATH.open("r", encoding="utf-8") as f:
             config.update(json.load(f))
