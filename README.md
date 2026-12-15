@@ -78,11 +78,11 @@ You can host and use the remote entirely on your Android phone using **Termux**:
    # Optional for ADB keyboard & cleanup:
    pkg install android-tools -y
    ```
-3. Copy the `Mini_Tv_Remote` folder (including your `config.json`) to your phone's `Downloads` folder, then move it into Termux:
+3. Copy the `Bravia-Tv-Remote` folder (including your `config.json`) to your phone's `Downloads` folder, then move it into Termux:
    ```bash
    termux-setup-storage
-   cp -r ~/storage/downloads/Mini_Tv_Remote ~/Mini_Tv_Remote
-   cd ~/Mini_Tv_Remote
+   cp -r ~/storage/downloads/Bravia-Tv-Remote ~/Bravia-Tv-Remote
+   cd ~/Bravia-Tv-Remote
    ```
 4. Start the server:
    ```bash
@@ -95,7 +95,7 @@ You can host and use the remote entirely on your Android phone using **Termux**:
 ## Project Structure
 
 ```text
-Mini_Tv_Remote/
+Bravia-Tv-Remote/
 ├── server.py              # Local HTTP proxy (Sony Bravia REST/IRCC + ADB)
 ├── config.example.json    # Sample configuration (copy to config.json)
 ├── README.md
